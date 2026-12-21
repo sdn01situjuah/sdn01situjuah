@@ -274,7 +274,7 @@ function editPhoto(g){
   var go=f?shrink(f).then(function(b){return AS.upload(b)}).then(function(r){g.img=r.id}):Promise.resolve();
   return go.then(function(){if(nw)S.galeri.push(g);return save()})});
 }
-function heroDefault(){return "foto/beranda-1.jpg"}
+function heroDefault(){return "beranda-1.jpg"}
 var HT=null,HI=0;
 function applyHero(){var box=document.querySelector('.hslides');if(!box)return;clearInterval(HT);box.innerHTML='';
  var L=(S.heroes&&S.heroes.length)?S.heroes:[{img:S.hero||''}];
